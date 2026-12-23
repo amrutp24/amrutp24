@@ -16,7 +16,7 @@ More on [Medium](https://amruteng.medium.com) and [AWS Builder Center](https://b
 ### Open source
 
 - **Terraform providers:** [fireworks](https://registry.terraform.io/providers/amrutp24/fireworks/latest) (the only Fireworks AI provider on the Registry) and [dataiku](https://registry.terraform.io/providers/amrutp24/dataiku/latest).
-- **Terraform modules:** [event-driven-sre](https://github.com/amrutp24/terraform-aws-event-driven-sre), [durable-agent-pipeline](https://registry.terraform.io/modules/amrutp24/durable-agent-pipeline/aws/latest), [pubsub-bq-pipeline](https://registry.terraform.io/modules/amrutp24/pubsub-bq-pipeline/google/latest), and [dss](https://registry.terraform.io/modules/amrutp24/dss/aws/latest) for AWS, Google Cloud and Azure.
+- **Terraform modules:** [event-driven-sre](https://registry.terraform.io/modules/amrutp24/event-driven-sre/aws/latest), [durable-agent-pipeline](https://registry.terraform.io/modules/amrutp24/durable-agent-pipeline/aws/latest), [pubsub-bq-pipeline](https://registry.terraform.io/modules/amrutp24/pubsub-bq-pipeline/google/latest), and [dss](https://registry.terraform.io/modules/amrutp24/dss/aws/latest) for AWS, Google Cloud and Azure.
 - **Tools:** [toil-radar](https://github.com/amrutp24/toil-radar) ranks what a team should automate first, [replayguard](https://github.com/amrutp24/replayguard) checks Lambda durable functions for determinism bugs, and [scp-preflight](https://github.com/amrutp24/scp-preflight) tests AWS service control policies before you attach them.
 
 ### Certifications
