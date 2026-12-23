@@ -23,6 +23,7 @@ Everything else is on [Medium](https://amruteng.medium.com) and [AWS Builder Cen
 ### Terraform modules
 
 - [durable-agent-pipeline](https://registry.terraform.io/modules/amrutp24/durable-agent-pipeline/aws/latest) (AWS): human-in-the-loop AI agent pipeline on Lambda durable functions, including the IAM grants durable functions need.
+- [event-driven-sre](https://github.com/amrutp24/terraform-aws-event-driven-sre) (AWS): turns Prometheus and Datadog alerts into automated remediation on EKS. A Step Functions runbook degrades, restarts or scales the service, checks the alert clears, and hands off to a person if it doesn't.
 - [pubsub-bq-pipeline](https://registry.terraform.io/modules/amrutp24/pubsub-bq-pipeline/google/latest) (Google Cloud): ingestion from Pub/Sub through Cloud Run into BigQuery, with OIDC push auth, dead-lettering and alerting. Example app in [gcp-pubsub-to-bq](https://github.com/amrutp24/gcp-pubsub-to-bq).
 - [dss](https://registry.terraform.io/modules/amrutp24/dss/aws/latest) (AWS, Google Cloud, Azure): runs Dataiku DSS on EC2, Compute Engine or an Azure VM, with the same inputs on each. [dss-bootstrap](https://registry.terraform.io/modules/amrutp24/dss-bootstrap/null/latest) renders the install script they share.
 
