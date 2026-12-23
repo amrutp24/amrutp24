@@ -6,6 +6,7 @@ AWS, GCP and Terraform for the day job. Outside of it I poke at new releases, br
 
 ### Selected writing
 
+- [I built a Terraform module that responds to EKS alerts automatically. The first real deploy found 12 bugs.](https://builder.aws.com/content/3NrgwI4grr9nMj0dwEBmw95JhwH/i-built-a-terraform-module-that-responds-to-eks-alerts-automatically-the-first-real-deploy-found-12-bugs) (AWS Builder Center, Dec 2026)
 - [I wrote a linter for a bug that can't be unit tested](https://amruteng.medium.com/i-wrote-a-linter-for-a-bug-that-cant-be-unit-tested-e296245eb39d) (Medium, Sep 2026)
 - [I blogged about an AWS docs gap. Eight days later, AWS closed it.](https://amruteng.medium.com/i-blogged-about-an-aws-docs-gap-eight-days-later-aws-closed-it-f335d81d8a7e) (Medium, Aug 2026)
 - [I put an embedding model in a Lambda container. A year later, here's what I got wrong.](https://amruteng.medium.com/i-put-an-embedding-model-in-a-lambda-container-a-year-later-heres-what-i-got-wrong-bcc1dc6995f4) (Medium, Aug 2026)
